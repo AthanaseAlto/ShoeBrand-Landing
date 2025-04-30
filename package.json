@@ -4,7 +4,7 @@
     "tailwindcss": "^4.1.4"
   },
   "scripts": {
-    "build": "npx tailwindcss -i ./assets/styles/main.css -o ./assets/styles/output.css",
+    "build": "node init && npx tailwindcss -i ./assets/styles/main.css -o ./assets/styles/output.css",
     "watch": "npx tailwindcss -i ./assets/styles/main.css -o ./assets/styles/output.css --watch"
   },
   "engines": {
